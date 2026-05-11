@@ -33,7 +33,8 @@ L'endpoint `/mcp` n'est pas une page web classique. Il reçoit des requêtes MCP
 http://127.0.0.1:3000/health
 ```
 
-![Health endpoint](docs/screenshots/health-endpoint.png)
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/51130451-7e0f-4ef2-ae0a-ec4eb2d96065" />
+
 
 ## Fonctionnalités
 
@@ -127,7 +128,8 @@ npm run smoke
 
 Le test liste les tools disponibles puis appelle `calculate`.
 
-![Smoke test](docs/screenshots/smoke-test.png)
+<img width="1280" height="760" alt="image" src="https://github.com/user-attachments/assets/519f531e-812c-4025-8117-7243a55b4fd7" />
+
 
 ## Tester avec MCP Inspector
 
@@ -139,7 +141,8 @@ npm run inspector:list-tools
 
 Sortie attendue : un JSON contenant `calculate` et `text_stats`.
 
-![MCP Inspector tools list](docs/screenshots/inspector-tools.png)
+<img width="1280" height="760" alt="image" src="https://github.com/user-attachments/assets/e8ce4bd7-a1bb-45bd-9f0d-d069cb6cf663" />
+
 
 Appeler directement un tool avec l'Inspector :
 
