@@ -128,7 +128,8 @@ npm run smoke
 
 Le test liste les tools disponibles puis appelle `calculate`.
 
-<img width="1280" height="760" alt="image" src="https://github.com/user-attachments/assets/519f531e-812c-4025-8117-7243a55b4fd7" />
+<img width="1280" height="760" alt="image" src="https://github.com/user-attachments/assets/04185c18-e693-46d8-8c27-07f37b9690d6" />
+
 
 
 ## Tester avec MCP Inspector
@@ -141,7 +142,8 @@ npm run inspector:list-tools
 
 Sortie attendue : un JSON contenant `calculate` et `text_stats`.
 
-<img width="1280" height="760" alt="image" src="https://github.com/user-attachments/assets/e8ce4bd7-a1bb-45bd-9f0d-d069cb6cf663" />
+<img width="1280" height="760" alt="image" src="https://github.com/user-attachments/assets/cd604413-d443-4dec-997c-04d2389e7125" />
+
 
 
 Appeler directement un tool avec l'Inspector :
